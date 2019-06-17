@@ -1,9 +1,9 @@
-Welcome to the letsfarm-API wiki!
+## Welcome to the letsFarm
 
-What is letsFarm?
-letsFarm is an idea that originated from a hackathon that was won in Feb of 2018. 
+## What is letsFarm?
+letsFarm is an idea that is aimed at solving the problems faced by many farmers. It is also aimed at making youths get back to farming hence the name letsFarm. simply a calling to make people get back to farming.
 
-This idea's core was to create an application that helps farmers overcome the uncertainties of farming which include. 
+This idea's core is to create an application that helps farmers overcome the uncertainties of farming which include. 
 - limited capital, therefore, stick to old ways of doing farming
 - Poor agricultural yields
 - lack of market for products 
