@@ -1,7 +1,7 @@
-# About the original solution
+## About the original solution
 The solution involves creating a mobile platform to enable users to share these burdens.
 
-# sample story of how the burdens would be shared.
+## sample story of how the burdens would be shared.
 users sign up on our platform and indicate their interests e.g poultry, piggery, etc.
 After indicating their interests platform employees make research and establish a set of required materials and items to facilitate a given project. 
 
