@@ -1,5 +1,3 @@
-## Welcome to the letsFarm
-
 ## What is letsFarm?
 letsFarm is an idea that is aimed at solving the problems faced by many farmers. It is also aimed at making youths get back to farming hence the name letsFarm. simply a calling to make people get back to farming.
 
